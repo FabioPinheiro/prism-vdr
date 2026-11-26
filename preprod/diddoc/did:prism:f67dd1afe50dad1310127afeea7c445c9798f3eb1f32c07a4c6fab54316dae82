@@ -1,0 +1,31 @@
+{
+  "id" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82",
+  "authentication" : [
+    {
+      "id" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82#auth-0",
+      "controller" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "NgXm6INkTcS8trjajplc-bUbivWWcg16Qe5BRAkxgsc",
+        "y" : "bFQT-SCUbNNV3PCZs0ZB9SkKJPqeOJolCVDeJOw-t9s",
+        "kid" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82#auth-0"
+      }
+    }
+  ],
+  "assertionMethod" : [
+    {
+      "id" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82#issuer-0",
+      "controller" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "8UfQ_DpCo0tJWDSITkgFIGI1lfilJr8tKmZ9OuaFjhQ",
+        "y" : "hazLozJ0vlYXdNwBYacLGCT1BQrgdhUjD3dYr4bDpro",
+        "kid" : "did:prism:f67dd1afe50dad1310127afeea7c445c9798f3eb1f32c07a4c6fab54316dae82#issuer-0"
+      }
+    }
+  ]
+}
