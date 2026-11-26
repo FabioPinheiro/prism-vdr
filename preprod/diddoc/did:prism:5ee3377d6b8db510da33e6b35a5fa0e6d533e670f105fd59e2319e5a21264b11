@@ -1,0 +1,50 @@
+{
+  "id" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11",
+  "authentication" : [
+    {
+      "id" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#auth-0",
+      "controller" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "i3hc7BXXmZIIw2JZvLQsM_Zpj60GwTWiR_z2XscG7m0",
+        "y" : "qxoGh30Wa0WYUgRRjicbM-UxLeMQzlpGJqEo2-TzFlk",
+        "kid" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#auth-0"
+      }
+    },
+    {
+      "id" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#auth-1",
+      "controller" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "cLuSbtX_ozKrRRKNQIAWu2Dgfx_BQEoXlBmMO778C_M",
+        "y" : "vJN4ssnLiITAqPEWF-1CF2huXaHUXp3D3AGpf-u0Isw",
+        "kid" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#auth-1"
+      }
+    }
+  ],
+  "assertionMethod" : [
+    {
+      "id" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#issuer-0",
+      "controller" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "aBBfB9gFwcuiFBYON4ToSzgi3tL3gPo9-ZmrVvp7Uj4",
+        "y" : "Sq4e6F2HnaUqmk1npzr_I2K8Ke5HyDVSvDlVWo9q3jo",
+        "kid" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#issuer-0"
+      }
+    }
+  ],
+  "service" : [
+    {
+      "id" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11#eidd-test-service-0",
+      "type" : "LinkedDomains",
+      "serviceEndpoint" : "https://example.com/eidd-prism-test"
+    }
+  ]
+}

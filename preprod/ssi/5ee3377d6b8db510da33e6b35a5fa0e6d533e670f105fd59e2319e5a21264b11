@@ -1,0 +1,51 @@
+{
+  "did" : "did:prism:5ee3377d6b8db510da33e6b35a5fa0e6d533e670f105fd59e2319e5a21264b11",
+  "latestHash" : "e128dbd4893339c7dd9440d250f661c7f18bddee91bf884b4deb9afc4da5b9a3",
+  "keys" : [
+    {
+      "CompressedECKey" : {
+        "id" : "master-0",
+        "usage" : "MasterKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "028d9739d30a0e021be3b41bdf13f5f3fc74dde99485f2751faf7eed4349b87ef6"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "auth-0",
+        "usage" : "AuthenticationKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "038b785cec15d7999208c36259bcb42c33f6698fad06c135a247fcf65ec706ee6d"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "issuer-0",
+        "usage" : "IssuingKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "0268105f07d805c1cba214160e3784e84b3822ded2f780fa3df999ab56fa7b523e"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "auth-1",
+        "usage" : "AuthenticationKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "0270bb926ed5ffa332ab45128d408016bb60e07f1fc1404a1794198c3bbefc0bf3"
+      }
+    }
+  ],
+  "services" : [
+    {
+      "id" : "eidd-test-service-0",
+      "type" : "LinkedDomains",
+      "serviceEndpoint" : "https://example.com/eidd-prism-test"
+    }
+  ],
+  "context" : [],
+  "disabled" : false,
+  "cursor" : {
+    "b" : 17433,
+    "o" : 0
+  }
+}
