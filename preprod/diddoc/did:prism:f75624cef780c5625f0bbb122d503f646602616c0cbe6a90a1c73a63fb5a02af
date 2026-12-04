@@ -1,0 +1,50 @@
+{
+  "id" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af",
+  "authentication" : [
+    {
+      "id" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#auth-0",
+      "controller" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "ylOFwCiB_CC0aPhsED253BgSBk7AuD9NFbjr8QU8Xhg",
+        "y" : "56nFwgj_NCtRkSojuIM6kJRJfjwE6WvGhpNyvXOBy-4",
+        "kid" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#auth-0"
+      }
+    },
+    {
+      "id" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#auth-1",
+      "controller" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "S7Ok-SShge_Lk0rWqHSoGt-jXvyFRQuSeBcIHZ-gk8w",
+        "y" : "25L_xUYabcsh5FZ4L7fEyw0O95Ep-BmnSiH42A-coWI",
+        "kid" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#auth-1"
+      }
+    }
+  ],
+  "assertionMethod" : [
+    {
+      "id" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#issuer-0",
+      "controller" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af",
+      "type" : "JsonWebKey2020",
+      "publicKeyJwk" : {
+        "kty" : "EC",
+        "crv" : "secp256k1",
+        "x" : "mSo35BnqM3-yicmXmFO42kZpF1EGzPajkkAXtUfJKxE",
+        "y" : "NxvLwwq9lgKXoCogTFcSJOXOWiyVF-qkz-lgP99_Izc",
+        "kid" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#issuer-0"
+      }
+    }
+  ],
+  "service" : [
+    {
+      "id" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af#eidd-demeter-test-service-0",
+      "type" : "LinkedDomains",
+      "serviceEndpoint" : "https://example.com/eidd-demeter-test"
+    }
+  ]
+}

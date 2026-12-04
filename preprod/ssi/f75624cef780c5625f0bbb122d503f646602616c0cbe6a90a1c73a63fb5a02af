@@ -1,0 +1,59 @@
+{
+  "did" : "did:prism:f75624cef780c5625f0bbb122d503f646602616c0cbe6a90a1c73a63fb5a02af",
+  "latestHash" : "550d8a977c97f9dcc6a010b505f7269428cbf290bb27aed30fad0dbcc34772e1",
+  "keys" : [
+    {
+      "CompressedECKey" : {
+        "id" : "master-0",
+        "usage" : "MasterKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "03957da4aca85c3861f696dcdabb96053ae3188d9843ebacf822ce1443a2c03d60"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "auth-0",
+        "usage" : "AuthenticationKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "02ca5385c02881fc20b468f86c103db9dc1812064ec0b83f4d15b8ebf1053c5e18"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "issuer-0",
+        "usage" : "IssuingKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "03992a37e419ea337fb289c9979853b8da4669175106ccf6a3924017b547c92b11"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "vdr-0",
+        "usage" : "VdrKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "021ea1cfceb9899b6163e63baff3d1d451c9405160ee0c2b27e7272dd56d92205c"
+      }
+    },
+    {
+      "CompressedECKey" : {
+        "id" : "auth-1",
+        "usage" : "AuthenticationKeyUsage",
+        "curve" : "secp256k1",
+        "data" : "024bb3a4f924a181efcb934ad6a874a81adfa35efc85450b927817081d9fa093cc"
+      }
+    }
+  ],
+  "services" : [
+    {
+      "id" : "eidd-demeter-test-service-0",
+      "type" : "LinkedDomains",
+      "serviceEndpoint" : "https://example.com/eidd-demeter-test"
+    }
+  ],
+  "context" : [],
+  "disabled" : true,
+  "cursor" : {
+    "b" : 17441,
+    "o" : 0
+  }
+}
